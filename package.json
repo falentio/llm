@@ -10,6 +10,9 @@
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "typecheck": "tsc -p tsconfig.json && pnpm -r typecheck",
+    "docker:dev": "docker compose -f dev/docker-compose.yml up -d",
+    "docker:dev:stop": "docker compose -f dev/docker-compose.yml down",
+    "docker:dev:logs": "docker compose -f dev/docker-compose.yml logs -f",
     "test": "vitest run",
     "test:watch": "vitest"
   },
