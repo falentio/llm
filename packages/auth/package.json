@@ -1,0 +1,23 @@
+{
+  "name": "@lomba/auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server.ts",
+    "./client": "./src/client.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "better-auth": "catalog:"
+  },
+  "devDependencies": {
+    "drizzle-orm": "catalog:"
+  },
+  "peerDependencies": {
+    "drizzle-orm": "catalog:"
+  }
+}

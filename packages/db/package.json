@@ -1,0 +1,26 @@
+{
+  "name": "@lomba/db",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./client": "./src/client.ts",
+    "./schema": "./src/schema/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "db:generate": "drizzle-kit generate",
+    "auth:generate": "better-auth generate --config ./auth.config.ts --output ./src/schema/auth.ts && node ./scripts/rename-exports.mjs ./src/schema/auth.ts"
+  },
+  "dependencies": {
+    "@libsql/client": "catalog:",
+    "drizzle-orm": "catalog:"
+  },
+  "devDependencies": {
+    "@better-auth/cli": "catalog:",
+    "@lomba/auth": "workspace:*",
+    "@types/node": "catalog:",
+    "drizzle-kit": "catalog:"
+  }
+}

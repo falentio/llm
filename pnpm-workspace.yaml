@@ -1,0 +1,37 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+allowBuilds:
+  "@prisma/client": true
+  better-sqlite3: true
+  esbuild: true
+  lefthook: true
+
+catalog:
+  typescript: ^6.0.2
+  vitest: ^4.1.10
+  oxlint: ^1.75.0
+  oxfmt: ^0.60.0
+  "@types/node": ^24.13.3
+  valibot: ^1.4.2
+  "@orpc/contract": ^1.14.8
+  "@orpc/valibot": ^1.14.8
+  "@orpc/openapi": ^1.14.8
+  "@orpc/server": ^1.14.8
+  "@orpc/client": ^1.14.8
+  "better-auth": ^1.6.25
+  "drizzle-orm": ^0.45.2
+  "drizzle-kit": ^0.31.5
+  "@libsql/client": ^0.15.9
+  "@better-auth/cli": ^1.4.21
+
+minimumReleaseAgeExclude:
+  - "@better-auth/core@1.6.25"
+  - "@better-auth/drizzle-adapter@1.6.25"
+  - "@better-auth/kysely-adapter@1.6.25"
+  - "@better-auth/memory-adapter@1.6.25"
+  - "@better-auth/mongo-adapter@1.6.25"
+  - "@better-auth/prisma-adapter@1.6.25"
+  - "@better-auth/telemetry@1.6.25"
+  - better-auth@1.6.25

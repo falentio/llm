@@ -1,0 +1,19 @@
+pre-commit:
+  jobs:
+    - name: lint
+      glob: "*.{js,ts,mjs,cjs,jsx,tsx}"
+      run: pnpm oxlint --fix {staged_files}
+      stage_fixed: true
+
+    - name: format
+      glob: "*.{js,ts,mjs,cjs,jsx,tsx,json,md,yml,yaml}"
+      run: pnpm oxfmt --write {staged_files}
+      stage_fixed: true
+
+pre-push:
+  jobs:
+    - name: typecheck
+      run: pnpm typecheck
+
+    - name: test
+      run: pnpm test
