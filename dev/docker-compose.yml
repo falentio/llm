@@ -27,7 +27,7 @@ services:
       start_period: 40s
 
   db:
-    image: postgres:16
+    image: postgres:18
     restart: unless-stopped
     container_name: litellm-db
     environment:
