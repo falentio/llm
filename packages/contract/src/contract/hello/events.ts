@@ -1,5 +1,5 @@
 import * as v from "valibot";
-import { createEvent } from "@lomba/utils";
+import { createEvent } from "@llm/utils";
 import { SHelloCreateOutput } from "./command/create.ts";
 import { SHelloRemoveOutput } from "./command/remove.ts";
 

@@ -1,5 +1,5 @@
 {
-  "name": "@lomba/auth",
+  "name": "@llm/auth",
   "version": "1.0.0",
   "private": true,
   "type": "module",

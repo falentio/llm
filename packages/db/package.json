@@ -1,5 +1,5 @@
 {
-  "name": "@lomba/db",
+  "name": "@llm/db",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@better-auth/cli": "catalog:",
-    "@lomba/auth": "workspace:*",
+    "@llm/auth": "workspace:*",
     "@types/node": "catalog:",
     "drizzle-kit": "catalog:"
   }

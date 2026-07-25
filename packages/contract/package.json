@@ -1,5 +1,5 @@
 {
-  "name": "@lomba/contract",
+  "name": "@llm/contract",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -10,7 +10,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@lomba/utils": "workspace:*",
+    "@llm/utils": "workspace:*",
     "@orpc/contract": "catalog:",
     "valibot": "catalog:"
   }

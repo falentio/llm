@@ -1,4 +1,4 @@
-# AGENTS.md — `@lomba/contract`
+# AGENTS.md — `@llm/contract`
 
 This package is the **single source of truth for the API surface**. It defines oRPC
 contracts (routes + valibot schemas) using a **contract-first** approach. It contains
@@ -83,11 +83,11 @@ src/
 ### Events: `E{Resource}{Action}`
 
 Events are typed domain messages published by command procedures. They live at
-`contract/{resource}/events.ts` and use `createEvent<T>` from `@lomba/utils`:
+`contract/{resource}/events.ts` and use `createEvent<T>` from `@llm/utils`:
 
 ```ts
 import * as v from "valibot";
-import { createEvent } from "@lomba/utils";
+import { createEvent } from "@llm/utils";
 import { SHelloCreateOutput } from "./command/create.ts";
 
 export const EHelloCreate = createEvent<v.InferOutput<typeof SHelloCreateOutput>>("hello.created");
@@ -284,7 +284,7 @@ augmentation of `ORPCErrorCode` in `@orpc/server`.
 4. Create `src/contract/account/events.ts` — one `E{Resource}{Action}` per command that emits:
    ```ts
    import * as v from "valibot";
-   import { createEvent } from "@lomba/utils";
+   import { createEvent } from "@llm/utils";
    import { SAccountUpdateOutput } from "./command/update.ts";
 
    export const EAccountUpdate =
@@ -345,7 +345,7 @@ schemas in the resource folder; only promote genuinely shared ones (e.g. paginat
 Consumers import from the package root:
 
 ```ts
-import { contract, schema } from "@lomba/contract";
+import { contract, schema } from "@llm/contract";
 
 contract.hello.world; // the oRPC contract procedure
 schema.SHelloBase; // the valibot schema

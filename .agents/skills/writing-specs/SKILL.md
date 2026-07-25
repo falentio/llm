@@ -183,7 +183,7 @@ Backend implementations must publish every listed event. The JS identifier (defi
 | ------------------- | ------------- | ------------ | --------------- | ----------------------------------- | --------------------- |
 | `{resource}.{verb}` | `event-store` | {procedure}  | `{schema name}` | {sync \| outbox \| fire-and-forget} | `E{Resource}{Action}` |
 
-{Event JS identifiers follow the naming convention `E{Resource}{Action}` and are defined in `contract/{resource}/events.ts` using `createEvent<T>` from `@lomba/utils`. The identifier is the canonical reference for backend code — use it for `emitter.emit()` and `emitter.on()`.}
+{Event JS identifiers follow the naming convention `E{Resource}{Action}` and are defined in `contract/{resource}/events.ts` using `createEvent<T>` from `@llm/utils`. The identifier is the canonical reference for backend code — use it for `emitter.emit()` and `emitter.on()`.}
 
 ## 9. Edge Cases
 

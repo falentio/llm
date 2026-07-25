@@ -1,6 +1,6 @@
 import { createClient } from "@libsql/client";
 import { drizzle } from "drizzle-orm/libsql";
-import { createAuth } from "@lomba/auth/server";
+import { createAuth } from "@llm/auth/server";
 
 const client = createClient({ url: ":memory:" });
 const db = drizzle({ client });

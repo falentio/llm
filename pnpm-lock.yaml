@@ -277,7 +277,7 @@ importers:
 
   packages/contract:
     dependencies:
-      '@lomba/utils':
+      '@llm/utils':
         specifier: workspace:*
         version: link:../utils
       '@orpc/contract':
@@ -299,7 +299,7 @@ importers:
       '@better-auth/cli':
         specifier: 'catalog:'
         version: 1.4.21(@better-fetch/fetch@1.1.21)(@libsql/client@0.15.15)(better-call@1.1.8(zod@4.4.3))(drizzle-kit@0.31.10)(jose@6.2.4)(kysely@0.28.17)(nanostores@1.4.1)(vitest@4.1.10(@types/node@24.13.3)(vite@8.1.5(@types/node@24.13.3)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.1)))
-      '@lomba/auth':
+      '@llm/auth':
         specifier: workspace:*
         version: link:../auth
       '@types/node':
